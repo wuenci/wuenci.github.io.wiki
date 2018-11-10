@@ -1,1 +1,0 @@
-Other side bar
